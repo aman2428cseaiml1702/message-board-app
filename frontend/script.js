@@ -6,7 +6,7 @@
 // Define the API URL. 
 // When deploying to Render, change this to your Render Web Service URL.
 // Example: const API_URL = 'https://my-backend.onrender.com/api/messages';
-const API_URL = 'http://localhost:3000/api/messages';
+const API_URL = 'https://message-board-app-8931.onrender.com/api/messages';
 
 const messagesContainer = document.getElementById('messages-container');
 const messageForm = document.getElementById('message-form');
