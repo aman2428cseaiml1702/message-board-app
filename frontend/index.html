@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Board API Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Message Board</h1>
+            <p>A full-stack application to demonstrate API requests.</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Form to Submit New Message -->
+            <section class="form-section">
+                <h2>Post a New Message</h2>
+                <form id="message-form" class="message-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="text">Message</label>
+                        <textarea id="text" name="text" rows="4" placeholder="Type your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </section>
+
+            <!-- Display Messages -->
+            <section class="messages-section">
+                <div class="messages-header">
+                    <h2>Live Messages</h2>
+                    <button id="refresh-btn" class="btn btn-secondary">Refresh</button>
+                </div>
+                
+                <div id="messages-container" class="messages-container">
+                    <div class="loading">Loading messages...</div>
+                    <!-- Messages will be injected here via JavaScript -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
